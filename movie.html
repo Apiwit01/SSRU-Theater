@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSRU Theater - Movie</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #4B392C;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #8B6741;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header img {
+            height: 70px;
+        }
+
+        .navbar {
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .navbar a.active {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .content {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .content h1 {
+            color: #8B6741;
+            font-size: 3rem;
+            margin-bottom: 50px;
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        .image-container img {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .footer {
+            background-color: #8B6741;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+        }
+
+        .recommendation {
+            background-color: #5C4635;
+            padding: 20px;
+            width: 40%;
+            border-radius: 10px;
+        }
+
+        .recommendation h2 {
+            text-align: center;
+        }
+
+        .movies {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .movie {
+            width: 30%;
+            margin: 10px;
+        }
+
+        .movie img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .shelf-image {
+            width: 55%;
+        }
+
+        .shelf-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .service {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+        }
+
+        .service p {
+            border: 1px solid #8B6741;
+            border-radius: 10px;
+            padding: 10px;
+            background-color: #8B6741;
+        }
+    </style>
+    <title>แนะนำหนังสยองขวัญ</title>
+</head>
+
+<body>
+    <div class="header">
+        <img src="ssru-logo-tran.png" alt="SSRU Logo"> <!-- Replace with the correct path to your logo -->
+        <div class="navbar">
+            <a href="Home.html">Home</a>
+            <a href="movie.html" class="active">Movie</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <h1>ประเภทของหนัง & กฎการใช้บริการ</h1>
+        <div class="image-container">
+            <img src="IMG20240725095655.jpg" alt="Movie Categories">
+            <!-- Replace with the correct path to your first image -->
+            <img src="IMG20240725101050.jpg" alt="Service Rules">
+            <!-- Replace with the correct path to your second image -->
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="recommendation">
+            <h2>สยองขวัญ<br>หนังแนะนำ</h2>
+            <div class="movies">
+                <div class="movie">
+                    <img src="width_140 (1).jpg" alt="IT">
+                </div>
+                <div class="movie">
+                    <img src="width_140.jpg" alt="Train to Busan">
+                </div>
+                <div class="movie">
+                    <img src="unnamed.jpg" alt="Bedtime Story">
+                </div>
+                <div class="movie">
+                    <img src="width_159.jpg" alt="Child's Play">
+                </div>
+            </div>
+        </div>
+        <div class="shelf-image">
+            <img src="IMG20240725100456.jpg" alt="DVD Shelf">
+        </div>
+    </div>
+
+    <!--  -->
+    <div class="container">
+        <div class="recommendation">
+            <h2>แอคชั่น<br>ผจญภัย</h2>
+            <div class="movies">
+                <div class="movie">
+                    <img src="Deadpool_(2016_poster).png" alt="IT">
+                </div>
+                <div class="movie">
+                    <img src="unnamed (1).jpg" alt="Train to Busan">
+                </div>
+                <div class="movie">
+                    <img src="unnamed.jpg" alt="Bedtime Story">
+                </div>
+                <div class="movie">
+                    <img src="Gozila.jpg" alt="Child's Play">
+                </div>
+            </div>
+        </div>
+        <div class="shelf-image">
+            <img src="movie action.jpg" alt="DVD Shelf">
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="recommendation">
+            <h2>การ์ตูน<br>อนิเมะ</h2>
+            <div class="movies">
+                <div class="movie">
+                    <img src="Jujutsu-Kaisen-ss2-ปกตั้ง-417x600.jpg" alt="IT">
+                </div>
+                <div class="movie">
+                    <img src="11111.jpg" alt="Train to Busan">
+                </div>
+                <div class="movie">
+                    <img src="Kimetsu-no-Yaiba-2021-anime.webp" alt="Bedtime Story">
+                </div>
+                <div class="movie">
+                    <img src="spyfamily.jpg" alt="Child's Play">
+                </div>
+            </div>
+        </div>
+        <div class="shelf-image">
+            <img src="anime.jpg" alt="DVD Shelf">
+        </div>
+    </div>
+
+    <div class="content">
+        <h1>กฎการใช้บริการ</h1>
+        <div class="image-container">
+        </div>
+    </div>
+    <div class="container">
+        <div class="service">
+            <p>
+                เวลาในการติดต่อขอใช้บริการ<br>
+                จันทร์-ศุกร์<br>
+                -ชมวิดีทัศน์ 10.00 น. - 16.00 น.<br>
+                1.บริการชมวีดีทัศน์รายบุคคล<br>
+                1 ท่าน ต่อ 1 เครื่อง (ได้ทำการยืนยันเป็นสมาชิกและบันทึกภาพในระบบเรียบร้อยแล้ว)<br>
+                รวบรวมบัตรนักศึกษา ยื่นติดต่อขอใช้บริการแก่เจ้าหน้าที่<br>
+                2.บริการชมวิดีทัศน์กลุ่มโซฟา<br>
+                ต้องมีสมาชิก 3-5 คน ทุกคนต้องทำการยืนยันเป็นสมาชิกและบันทึกภาพในระบบเรียบร้อยแล้ว<br>
+                รวบรวมบัตรนักศึกษา ยื่นติดต่อขอใช้บริการแก่เจ้าหน้าที่<br>
+                3.บริการชมวิดีทัศน์ห้อง Theater<br>
+                ต้องมีสมาชิก 6-12 คน ทุกคนต้องทำการยืนยันเป็นสมาชิกและบันทึกภาพในระบบเรียบร้อยแล้ว<br>
+                รวบรวมบัตรนักศึกษา ยื่นติดต่อขอใช้บริการแก่เจ้าหน้าที่
+            </p>
+        </div>
+    </div>
+    <div class="footer">
+        © 2012 - 2016 ศูนย์วิทยบริการ มหาวิทยาลัยราชภัฏสวนสุนันทา<br>
+        เลขที่ 1 ถนนอู่ทองนอก แขวงดุสิต เขตดุสิต กรุงเทพมหานคร 10300 โทรศัพท์ 02-160-1246
+    </div>
+
+</body>
+
+</html>
